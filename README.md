@@ -2,7 +2,7 @@
   <img src="https://your-image-url-here.com" alt="Your Name">
 </p> -->
 
-## Alec Ramdhan
+## Alec
 Software developer specializing in data systems and computer vision, building production-ready tools, real-time ML pipelines, and open-source developer tooling.
 
 ## Open Source Contributions
